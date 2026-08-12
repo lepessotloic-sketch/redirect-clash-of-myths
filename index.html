@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Clash of Myths — Glory : nouveau site officiel</title>
+
+<!-- Redirection immediate. Le delai 0 est important : Google traite un refresh
+     instantane comme une redirection et suit le lien. -->
+<meta http-equiv="refresh" content="0; url=https://clashofmyths.com/">
+
+<!-- Dit a Google que la page de reference est celle du nouveau domaine, pour
+     qu'il consolide les deux adresses au lieu de les mettre en concurrence. -->
+<link rel="canonical" href="https://clashofmyths.com/">
+
+<style>
+  html,body{height:100%}
+  body{margin:0;display:flex;align-items:center;justify-content:center;
+    background:#0e080a;color:#d8d0c4;text-align:center;padding:28px;
+    font-family:"Jost","Segoe UI",system-ui,sans-serif;font-weight:300;line-height:1.7}
+  h1{font-family:"Cinzel","Palatino Linotype",Georgia,serif;font-weight:700;
+    font-size:clamp(20px,4vw,28px);color:#f0d391;margin:0 0 14px;letter-spacing:.04em}
+  p{margin:0;font-size:15px;max-width:46ch}
+  a{color:#e8b849}
+</style>
+</head>
+<body>
+  <main>
+    <h1>Clash of Myths &mdash; Glory</h1>
+    <p>Le site officiel a déménagé.<br>
+       Vous allez être redirigé vers
+       <a href="https://clashofmyths.com/">clashofmyths.com</a>.</p>
+  </main>
+  <!-- Filet de securite si le meta refresh est bloque par le navigateur. -->
+  <script>location.replace("https://clashofmyths.com/");</script>
+</body>
+</html>
